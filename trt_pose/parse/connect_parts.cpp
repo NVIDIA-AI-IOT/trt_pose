@@ -17,7 +17,7 @@ void connect_parts_out(int *object_counts,     // 1
                        void *workspace) {
 
   // initialize objects
-  for (int i = 0; i < C * M; i++) {
+  for (int i = 0; i < P * C; i++) {
     objects[i] = -1;
   }
 
