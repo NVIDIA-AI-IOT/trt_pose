@@ -28,7 +28,13 @@ To get started with trt_pose, follow these steps.
     sudo python3 setup.py install --plugins
     ```
 
-3. Install other miscellaneous packages
+3. Install the ONNX dependencies used by the `use_onnx=True` conversion path
+
+    ```python
+    sudo pip3 install onnx onnx-graphsurgeon
+    ```
+
+4. Install other miscellaneous packages
 
     ```python
     sudo pip3 install tqdm cython pycocotools
